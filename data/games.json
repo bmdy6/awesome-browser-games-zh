@@ -680,6 +680,28 @@
       "license": "",
       "checked_at": "2026-11-09",
       "playtested": false
+    },
+    {
+      "id": "china-life-simulator",
+      "name": "中国人生模拟器",
+      "category": "strategy",
+      "summary": "280+ 随机事件与 30 种人生结局的中文原生浏览器文字模拟策略游戏，即开即玩。",
+      "play_url": "https://ceshousu.com/games/china-life-simulator/",
+      "source_url": "",
+      "source_status": "closed",
+      "zh_status": "yes",
+      "labels": [
+        "文字模拟",
+        "策略",
+        "中文原生",
+        "单人"
+      ],
+      "cover_url": "https://ceshousu.com/assets/social-games.png",
+      "note": "官方双语网页端直接可玩，免安装免注册，支持每日同题种子。",
+      "featured": false,
+      "license": "",
+      "checked_at": "2026-11-29",
+      "playtested": false
     }
   ]
 }
