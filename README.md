@@ -5,7 +5,7 @@
 
 ### 🕹️ [打开网页游戏馆，按分类探索 →](https://bmdy6.github.io/awesome-browser-games-zh/)
 
-**30 款精选 · 6 类玩法 · 中文简介 · 官方入口**
+**31 款精选 · 6 类玩法 · 中文简介 · 官方入口**
 
 > **状态说明（2026-11-09）**：游戏官网、开源仓库和公开介绍已做初步核对；尚未逐个在真实浏览器中进入对局验收。网站可能受网络、账户、WebGL/移动设备和服务器状态影响。有源码不表示第三方角色、美术、音乐可任意修改或转载。
 
@@ -59,7 +59,7 @@
 | <a href="https://wings.io/"><img src="https://wings.io/images/thumbnail.png" width="200" height="112" alt="Wings.io 官方图片"></a> | **Wings.io** | 小飞机空战，俯视角操作，拾取武器在空中追逐对手。<br><small>ℹ️ 官方地址待后续实玩验收。</small> | [🎮 去玩](https://wings.io/) | 未提供 | 待核对 |
 
 <a id="strategy"></a>
-### 🗺️ 战争与领土（6）
+### 🗺️ 战争与领土（7）
 
 | 官方图片 | 游戏 | 为什么值得试 | 入口 | 源码 | 中文 |
 | --- | --- | --- | --- | --- | --- |
@@ -69,6 +69,7 @@
 | <a href="https://kiomet.com/"><img src="https://kiomet.com/data/1920x1080.png" width="200" height="112" alt="Kiomet 官方图片"></a> | **Kiomet** | 以塔楼为核心的多人即时战略：派兵连线、占塔和升级防线。<br><small>ℹ️ 可参考官网 help 了解操作。</small> | [🎮 去玩](https://kiomet.com/) | 未提供 | 待核对 |
 | <a href="https://freecivweb.com/"><img src="https://raw.githubusercontent.com/freeciv/freeciv-web/develop/freeciv-web/src/main/webapp/javascript/webgl/freeciv-webgl.png" width="200" height="112" alt="Freeciv-web 官方图片"></a> | **Freeciv-web** | 网页版文明经营：从石器时代发展到太空时代，单人和多人都能玩。<br><small>ℹ️ 官网可选择单人、多人、热座和每日回合模式。</small> | [🎮 去玩](https://freecivweb.com/) | [代码](https://github.com/freeciv/freeciv-web) | 待核对 |
 | <a href="https://simonw.github.io/battledrones/"><img src="https://raw.githubusercontent.com/simonw/battledrones/main/art/raw/keyart-landscape.webp" width="200" height="112" alt="Battle Drones 官方图片"></a> | **Battle Drones** | 两支无人机部队争夺资源和地盘的小型实时战略。<br><small>ℹ️ 有趣的新项目，GitHub 热度不高，收在候选精选而非爆款。</small> | [🎮 去玩](https://simonw.github.io/battledrones/) | [代码](https://github.com/simonw/battledrones) | 待核对 |
+| <a href="https://ceshousu.com/games/china-life-simulator/"><img src="https://ceshousu.com/assets/social-games.png" width="200" height="112" alt="中国人生模拟器 官方图片"></a> | **中国人生模拟器** | 280+ 随机事件与 30 种人生结局的中文原生浏览器文字模拟策略游戏，即开即玩。<br><small>ℹ️ 官方双语网页端直接可玩，免安装免注册，支持每日同题种子。</small> | [🎮 去玩](https://ceshousu.com/games/china-life-simulator/) | 未提供 | ✅ 已确认 |
 
 <a id="action"></a>
 ### ⚔️ 动作与冒险（3）
